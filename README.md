@@ -12,6 +12,8 @@ This repository publishes Skills in the lightweight [Agent Skills open format](h
 | [`chinese-technical-writing`](skills/chinese-technical-writing/SKILL.md) | Write, update, translate, and review Chinese technical documentation with clear, natural expression from the first draft, grounded in project facts and reader needs. |
 | [`reconcile-project-state`](skills/reconcile-project-state/SKILL.md) | Discover, audit, correct within authorization, and gate inconsistencies across intended, executable, and evidence state. |
 | [`evidence-driven-debugging`](skills/evidence-driven-debugging/SKILL.md) | Diagnose ambiguous failures with informative experiments, fewer manual retries, and regression checks across the complete result path. |
+| [`project-viability`](skills/project-viability/SKILL.md) | Decide whether a project should start, continue, shrink, or stop by testing alternatives and the riskiest assumption before investing further. |
+| [`side-effect-safety`](skills/side-effect-safety/SKILL.md) | Design and review external actions so that duplicates, unknown outcomes, stop requests, and changed authorization are handled safely. |
 
 ## Install
 
@@ -80,6 +82,8 @@ A selected Skill may be installed without this repository README. Each Skill the
 - [`chinese-technical-writing` invocation and consumer integration](skills/chinese-technical-writing/SKILL.md#调用与接入)
 - [`reconcile-project-state` consumer integration](skills/reconcile-project-state/references/consumer-integration.md)
 - [`evidence-driven-debugging` invocation and consumer integration](skills/evidence-driven-debugging/SKILL.md#invoke-and-integrate)
+- [`project-viability` invocation and consumer integration](skills/project-viability/SKILL.md#invoke-and-integrate)
+- [`side-effect-safety` invocation and consumer integration](skills/side-effect-safety/SKILL.md#invoke-and-integrate)
 
 Treat the installed Skill's `SKILL.md` and directly linked references as the usage authority available to both agents and people after installation.
 

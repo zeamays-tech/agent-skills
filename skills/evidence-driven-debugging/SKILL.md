@@ -40,6 +40,8 @@ Capture the failing stage before repeating it: project only necessary metadata s
 
 A retry must have stated information value: changed instrumentation, a controlled variable, or a bounded sampling plan for an intermittent hypothesis. Do not treat repetition alone as progress. When the limit is reached or attempts stop distinguishing hypotheses, stop that experiment, summarize the evidence, and change the diagnostic approach. Inconclusive evidence calls for better observation, not a success label.
 
+Keep the limit of one experiment separate from any budget agreed for the user's goal. When an experiment reaches its limit, another approach may use the remaining goal budget. Count that budget in its agreed units, such as time, real attempts, or user impact, across hypotheses, tools, scripts, sessions, and handoffs; renaming the check does not reset it. When it is exhausted, stop the activity it restricts, report what was learned, and let the user decide whether to continue. Organizing evidence and authorized offline checks outside that restriction may continue. Do not invent a budget or an extra approval step when none was agreed.
+
 If human participation is indispensable, prepare the code, checks, evidence capture, and result branches first. Request the smallest concrete action, explain what it will distinguish, and say what ends the attempt. Reuse existing authorization; skill invocation grants no additional production, credential, deployment, or cross-repository access and imposes no redundant approval step. For an authorized disruptive experiment, identify containment or rollback before acting.
 
 ## Repair the complete result path
